@@ -30,5 +30,10 @@ namespace ejercicio
             textBox1.Text = "";
            
         }
+
+        private void label1_MouseHover(object sender, EventArgs e)
+        {
+
+        }
     }
 }
